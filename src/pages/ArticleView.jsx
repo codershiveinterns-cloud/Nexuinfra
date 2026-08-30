@@ -78,10 +78,11 @@ export default function ArticleView() {
             paddingTop: '24px',
             borderTop: '1px solid var(--color-border)'
           }}>
-            {article.slug === 'pchealthlens-review-scan-score-restore' && (
-              <button 
-                type="button"
-                disabled
+            {(article.buyUrl || article.slug === 'pchealthlens-review-scan-score-restore') && (
+              <a 
+                href={article.buyUrl || "https://store.wisecleaner.com/order/checkout.php?PRODS=4570742&QTY=1&AFFILIATE=257307&CART=1"}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn btn-primary"
                 style={{
                   borderRadius: '12px',
@@ -91,15 +92,15 @@ export default function ArticleView() {
                   display: 'inline-flex',
                   alignItems: 'center',
                   justifyContent: 'center',
+                  gap: '8px',
                   boxShadow: 'var(--shadow-sm)',
-                  cursor: 'not-allowed',
-                  opacity: 0.7,
-                  pointerEvents: 'none'
+                  textDecoration: 'none',
+                  color: '#ffffff'
                 }}
-                onClick={(e) => e.preventDefault()}
               >
+                <ShoppingCart size={18} />
                 Buy Now
-              </button>
+              </a>
             )}
 
             <Link 
