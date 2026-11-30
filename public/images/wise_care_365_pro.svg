@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="PC care dashboard showing a system health gauge and cleanup results">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060a12"/>
+      <stop offset="1" stop-color="#0b1626"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="48%" r="45%">
+      <stop offset="0" stop-color="#0284c7" stop-opacity="0.42"/>
+      <stop offset="0.55" stop-color="#0284c7" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#131d2e"/>
+      <stop offset="1" stop-color="#0d1524"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0284c7"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0H0V50" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+
+  <!-- app window -->
+  <rect x="250" y="130" width="1100" height="640" rx="22" fill="url(#panel)" stroke="#334155" stroke-width="2"/>
+  <path d="M250 190h1100" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="290" cy="160" r="8" fill="#f97316"/>
+  <circle cx="318" cy="160" r="8" fill="#38bdf8"/>
+  <circle cx="346" cy="160" r="8" fill="#10b981"/>
+  <rect x="640" y="150" width="320" height="20" rx="10" fill="#1f2937"/>
+
+  <!-- sidebar -->
+  <path d="M340 190v580" stroke="#1e293b" stroke-width="2"/>
+  <g fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="278" y="232" width="34" height="34" rx="8" fill="#0284c7" fill-opacity="0.25" stroke="#38bdf8"/>
+    <path d="M287 251l6 6 12-13" stroke="#38bdf8"/>
+    <circle cx="295" cy="327" r="15"/>
+    <path d="M295 318v9l6 5"/>
+    <path d="M281 392h28M281 402h28M281 412h18"/>
+    <path d="M295 462l15 6v11c0 9-6 15-15 19-9-4-15-10-15-19v-11z"/>
+    <rect x="280" y="540" width="30" height="22" rx="4"/>
+    <path d="M288 572h14"/>
+  </g>
+
+  <!-- gauge -->
+  <circle cx="650" cy="480" r="170" fill="#38bdf8" opacity="0.16" filter="url(#soft)"/>
+  <circle cx="650" cy="480" r="150" fill="#0b1220" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="650" cy="480" r="128" fill="none" stroke="#1f2937" stroke-width="20"/>
+  <circle cx="650" cy="480" r="128" fill="none" stroke="url(#ring)" stroke-width="20" stroke-linecap="round"
+          stroke-dasharray="740 804" transform="rotate(-90 650 480)"/>
+  <g fill="none" stroke="#334155" stroke-width="2">
+    <circle cx="650" cy="480" r="100" stroke-dasharray="3 11"/>
+  </g>
+  <!-- shield with check -->
+  <path d="M650 404l62 24v46c0 40-26 68-62 84-36-16-62-44-62-84v-46z" fill="#0284c7" fill-opacity="0.22" stroke="#38bdf8" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M620 480l22 22 40-44" fill="none" stroke="#f8fafc" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- status pill under gauge -->
+  <rect x="560" y="672" width="180" height="44" rx="22" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-width="2"/>
+  <circle cx="590" cy="694" r="7" fill="#10b981"/>
+  <rect x="608" y="687" width="104" height="14" rx="7" fill="#10b981" fill-opacity="0.75"/>
+
+  <!-- result rows -->
+  <g>
+    <g transform="translate(900 250)">
+      <rect width="390" height="92" rx="14" fill="#0b1220" stroke="#1e293b" stroke-width="2"/>
+      <rect x="20" y="22" width="48" height="48" rx="12" fill="#0284c7" fill-opacity="0.22"/>
+      <path d="M34 40h20l-2 20H36zM31 40h26M40 36h8" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="86" y="26" width="150" height="14" rx="7" fill="#cbd5e1"/>
+      <rect x="86" y="56" width="280" height="10" rx="5" fill="#1f2937"/>
+      <rect x="86" y="56" width="238" height="10" rx="5" fill="url(#bar)"/>
+    </g>
+    <g transform="translate(900 362)">
+      <rect width="390" height="92" rx="14" fill="#0b1220" stroke="#1e293b" stroke-width="2"/>
+      <rect x="20" y="22" width="48" height="48" rx="12" fill="#10b981" fill-opacity="0.2"/>
+      <path d="M44 32l3 9h9l-7 6 3 9-8-6-8 6 3-9-7-6h9z" fill="none" stroke="#10b981" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="86" y="26" width="190" height="14" rx="7" fill="#cbd5e1"/>
+      <rect x="86" y="56" width="280" height="10" rx="5" fill="#1f2937"/>
+      <rect x="86" y="56" width="196" height="10" rx="5" fill="#10b981"/>
+    </g>
+    <g transform="translate(900 474)">
+      <rect width="390" height="92" rx="14" fill="#0b1220" stroke="#1e293b" stroke-width="2"/>
+      <rect x="20" y="22" width="48" height="48" rx="12" fill="#f97316" fill-opacity="0.2"/>
+      <path d="M47 30l-12 18h9l-3 14 12-18h-9z" fill="none" stroke="#f97316" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="86" y="26" width="120" height="14" rx="7" fill="#cbd5e1"/>
+      <rect x="86" y="56" width="280" height="10" rx="5" fill="#1f2937"/>
+      <rect x="86" y="56" width="150" height="10" rx="5" fill="#f97316"/>
+    </g>
+    <g transform="translate(900 586)">
+      <rect width="390" height="92" rx="14" fill="#0b1220" stroke="#1e293b" stroke-width="2"/>
+      <rect x="20" y="22" width="48" height="48" rx="12" fill="#0284c7" fill-opacity="0.22"/>
+      <path d="M33 54v-8a11 11 0 0122 0v8zM30 54h28v8H30z" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="86" y="26" width="170" height="14" rx="7" fill="#cbd5e1"/>
+      <rect x="86" y="56" width="280" height="10" rx="5" fill="#1f2937"/>
+      <rect x="86" y="56" width="262" height="10" rx="5" fill="url(#bar)"/>
+    </g>
+  </g>
+
+  <!-- action button -->
+  <rect x="900" y="700" width="390" height="46" rx="12" fill="#f97316"/>
+  <rect x="1035" y="716" width="120" height="14" rx="7" fill="#ffffff"/>
+
+  <!-- floating accents -->
+  <g fill="#38bdf8">
+    <circle cx="150" cy="210" r="5" opacity="0.7"/>
+    <circle cx="1470" cy="250" r="4" opacity="0.6"/>
+    <circle cx="1440" cy="690" r="6" opacity="0.5"/>
+    <circle cx="130" cy="640" r="4" opacity="0.6"/>
+  </g>
+  <g fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.35">
+    <path d="M90 450h110l30-40"/>
+    <path d="M1510 470h-110l-30 40"/>
+  </g>
+</svg>
