@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import Breadcrumbs from '../components/Breadcrumbs';
-import { Mail, MapPin, ShieldCheck, Send, CheckCircle2 } from 'lucide-react';
+import { Mail, MapPin, Phone, ShieldCheck, Send, CheckCircle2 } from 'lucide-react';
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -72,6 +72,32 @@ export default function Contact() {
               </div>
             </div>
 
+            {/* Item: Phone */}
+            <div style={{ display: 'flex', gap: '16px', alignItems: 'flex-start' }}>
+              <div style={{
+                width: '44px',
+                height: '44px',
+                borderRadius: '10px',
+                backgroundColor: 'rgba(56, 189, 248, 0.1)',
+                border: '1px solid rgba(56, 189, 248, 0.2)',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                color: '#38bdf8',
+                flexShrink: 0
+              }}>
+                <Phone size={20} />
+              </div>
+              <div>
+                <div style={{ fontWeight: '700', fontSize: '1.05rem', color: 'var(--color-primary)', marginBottom: '4px' }}>
+                  Phone
+                </div>
+                <a href="tel:+919929857961" style={{ color: '#38bdf8', fontSize: '0.95rem', fontWeight: '500', textDecoration: 'none' }}>
+                  +91 99298 57961
+                </a>
+              </div>
+            </div>
+
             {/* Item 2: Corporate Headquarters */}
             <div style={{ display: 'flex', gap: '16px', alignItems: 'flex-start' }}>
               <div style={{ 
@@ -93,9 +119,9 @@ export default function Contact() {
                   Corporate Headquarters
                 </div>
                 <div style={{ color: 'var(--color-muted)', fontSize: '0.92rem', lineHeight: '1.5' }}>
-                  2213 McBride Ave, 2nd Floor<br />
-                  Utica, NY 13502<br />
-                  <span style={{ color: '#38bdf8', fontWeight: '600' }}>UNITED STATES</span>
+                  A-108, Road No. 5, Murlipura<br />
+                  Jaipur, Rajasthan 302013<br />
+                  <span style={{ color: '#38bdf8', fontWeight: '600' }}>INDIA</span>
                 </div>
               </div>
             </div>

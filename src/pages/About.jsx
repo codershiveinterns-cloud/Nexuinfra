@@ -147,13 +147,18 @@ export default function About() {
               margin: '16px 0 24px' 
             }}>
               <div style={{ fontWeight: '700', fontSize: '1.05rem', color: 'white', lineHeight: '1.6' }}>
-                2213 McBride Ave, 2nd Floor
+                A-108, Road No. 5, Murlipura
               </div>
               <div style={{ color: 'var(--color-muted)', fontSize: '0.95rem', lineHeight: '1.5' }}>
-                Utica, NY 13502
+                Jaipur, Rajasthan 302013
               </div>
               <div style={{ color: '#38bdf8', fontWeight: '600', fontSize: '0.95rem', marginTop: '4px' }}>
-                UNITED STATES
+                INDIA
+              </div>
+              <div style={{ fontSize: '0.95rem', marginTop: '8px' }}>
+                <a href="tel:+919929857961" style={{ color: 'var(--color-muted)', textDecoration: 'none' }}>
+                  Phone: +91 99298 57961
+                </a>
               </div>
             </div>
 
