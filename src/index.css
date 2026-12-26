@@ -885,6 +885,24 @@ button {
   display: block;
 }
 
+.card-thumbnail-wrapper.image-fit-contain,
+.article-featured-image-wrapper.image-fit-contain {
+  background-color: #ffffff;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-thumbnail.image-fit-contain,
+.article-featured-image.image-fit-contain {
+  width: auto;
+  max-width: 100%;
+  height: 100%;
+  max-height: 380px;
+  object-fit: contain;
+}
+
 .card-meta {
   display: flex;
   align-items: center;

@@ -2,7 +2,7 @@ import React from 'react';
 import { useParams, useLocation, Link } from 'react-router-dom';
 import { ALL_ARTICLES, CATEGORIES } from '../data/siteData';
 import Breadcrumbs from '../components/Breadcrumbs';
-import { Clock, ArrowRight } from 'lucide-react';
+import { Clock, ShoppingCart } from 'lucide-react';
 
 export default function CategoryView({ category: propCategory }) {
   const { categorySlug } = useParams();
@@ -34,8 +34,16 @@ export default function CategoryView({ category: propCategory }) {
           <article key={art.id} className="article-card">
             <div>
               {art.imageUrl && (
-                <Link to={`/${art.category}/${art.slug}`} className="card-thumbnail-wrapper">
-                  <img src={art.imageUrl} alt={art.title} className="card-thumbnail" loading="lazy" />
+                <Link
+                  to={`/${art.category}/${art.slug}`}
+                  className={`card-thumbnail-wrapper${art.imageFit === 'contain' ? ' image-fit-contain' : ''}`}
+                >
+                  <img
+                    src={art.imageUrl}
+                    alt={art.title}
+                    className={`card-thumbnail${art.imageFit === 'contain' ? ' image-fit-contain' : ''}`}
+                    loading="lazy"
+                  />
                 </Link>
               )}
               <span className="card-category">{art.categoryLabel}</span>
@@ -48,7 +56,20 @@ export default function CategoryView({ category: propCategory }) {
               <span style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
                 <Clock size={14} /> {art.readTime}
               </span>
-              <span>Updated {art.updatedDate}</span>
+              {art.showCardBuyButton && art.buyUrl ? (
+                <a
+                  href={art.buyUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-primary btn-sm"
+                  style={{ color: '#ffffff', textDecoration: 'none' }}
+                >
+                  <ShoppingCart size={14} />
+                  Buy Now
+                </a>
+              ) : (
+                <span>Updated {art.updatedDate}</span>
+              )}
             </div>
           </article>
         ))}

@@ -57,8 +57,12 @@ export default function ArticleView() {
           </div>
 
           {article.imageUrl && (
-            <div className="article-featured-image-wrapper">
-              <img src={article.imageUrl} alt={article.title} className="article-featured-image" />
+            <div className={`article-featured-image-wrapper${article.imageFit === 'contain' ? ' image-fit-contain' : ''}`}>
+              <img
+                src={article.imageUrl}
+                alt={article.title}
+                className={`article-featured-image${article.imageFit === 'contain' ? ' image-fit-contain' : ''}`}
+              />
             </div>
           )}
 
